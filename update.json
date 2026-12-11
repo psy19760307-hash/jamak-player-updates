@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
+  "versionCode": 10,
+  "versionName": "0.10",
   "apkUrl": "https://raw.githubusercontent.com/psy19760307-hash/jamak-player-updates/main/jamak-player.apk",
-  "notes": "AI가 느려져도 영화가 멈추지 않아요. AI 속도(최근 3줄) 표시, 열 줄이기"
+  "notes": "AI 번역만 쓰기(기본 켬): 딱딱한 빠른 번역은 안 보여요. 영화 미리 준비해 두기: 충전하면서 영화 전체를 AI로 번역해 두면 안 멈추고 볼 수 있어요."
 }
