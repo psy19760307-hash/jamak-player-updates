@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
+  "versionCode": 8,
+  "versionName": "0.8",
   "apkUrl": "https://raw.githubusercontent.com/psy19760307-hash/jamak-player-updates/main/jamak-player.apk",
-  "notes": "AI 번역이 준비될 때까지 기다렸다 재생 (딱딱한 '~습니다' 자막이 거의 안 나와요), AI 속도·GPU 표시"
+  "notes": "AI 번역을 기다리다 멈추던 문제 해결"
 }
