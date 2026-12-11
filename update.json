@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
+  "versionCode": 7,
+  "versionName": "0.7",
   "apkUrl": "https://raw.githubusercontent.com/psy19760307-hash/jamak-player-updates/main/jamak-player.apk",
-  "notes": "소리 표시 추가: 재생 화면 '소리' 버튼으로 (흐느낌), (비명) 같은 소리를 자막에 표시"
+  "notes": "AI 번역이 준비될 때까지 기다렸다 재생 (딱딱한 '~습니다' 자막이 거의 안 나와요), AI 속도·GPU 표시"
 }
