@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
+  "versionCode": 5,
+  "versionName": "0.5",
   "apkUrl": "https://raw.githubusercontent.com/psy19760307-hash/jamak-player-updates/main/jamak-player.apk",
-  "notes": "업데이트 방식을 바꿨어요 (Play 프로텍트 차단 해결)"
+  "notes": "AI 고급 번역 추가 (앞뒤 대사를 보고 자연스럽게 번역)"
 }
