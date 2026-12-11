@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
+  "versionCode": 6,
+  "versionName": "0.6",
   "apkUrl": "https://raw.githubusercontent.com/psy19760307-hash/jamak-player-updates/main/jamak-player.apk",
-  "notes": "AI 고급 번역 추가 (앞뒤 대사를 보고 자연스럽게 번역)"
+  "notes": "소리 표시 추가: 재생 화면 '소리' 버튼으로 (흐느낌), (비명) 같은 소리를 자막에 표시"
 }
