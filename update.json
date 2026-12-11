@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
+  "versionCode": 4,
+  "versionName": "0.4",
   "apkUrl": "https://raw.githubusercontent.com/psy19760307-hash/jamak-player-updates/main/jamak-player.apk",
-  "notes": "앱 안에서 '업데이트' 버튼 한 번으로 새 버전 설치"
+  "notes": "업데이트 방식을 바꿨어요 (Play 프로텍트 차단 해결)"
 }
